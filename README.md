@@ -32,7 +32,7 @@ Copy code
 ## ▶️ How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Hindu309/todoapp-task6.git
+   git clone https://github.com/Hindu309/ToDoApp.git
    cd todoapp-task6
 Open in Eclipse (or IntelliJ).
 
